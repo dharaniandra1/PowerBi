@@ -1,0 +1,106 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#f4f6f9;
+color:#333;
+line-height:1.6;
+}
+
+.hero{
+background:linear-gradient(135deg,#1f2937,#111827);
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+.hero h1{
+font-size:3rem;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:1.2rem;
+}
+
+section{
+max-width:1100px;
+margin:50px auto;
+padding:0 20px;
+}
+
+h2{
+margin-bottom:20px;
+color:#1f2937;
+text-align:center;
+}
+
+.about{
+text-align:center;
+}
+
+.about p{
+max-width:800px;
+margin:auto;
+}
+
+.skill-container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+}
+
+.skill-container span{
+background:white;
+padding:12px 20px;
+border-radius:25px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+font-weight:600;
+}
+
+.card{
+background:white;
+border-radius:15px;
+padding:30px;
+box-shadow:0 6px 20px rgba(0,0,0,0.12);
+}
+
+.card h3{
+text-align:center;
+margin-bottom:20px;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+.card p{
+margin-bottom:20px;
+}
+
+.card ul{
+margin-left:20px;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:10px 0;
+}
+
+footer{
+background:#1f2937;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:50px;
+}
